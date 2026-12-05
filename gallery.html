@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | The Crimson Table</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+        <h2 class="logo">The Crimson Table</h2>
+        <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="gallery-section">
+        <h1>Our Food Gallery</h1>
+        <p class="gallery-intro">
+                Discover the delicious flavours and
+                welcoming atmosphere of The Crimson Table.
+       </p>
+       <div class="gallery-grid">
+       <figure class="gallery-item">
+      <img src="images/restro.png"
+       alt="Elegant restaurant interior"
+      class="gallery-image"
+      loading="lazy">
+      <figcaption>
+      Our Beautiful Restaurant
+      </figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="images/momo.png"
+                         alt="Traditional Nepali momo dumplings"
+                         class="gallery-image"
+                         loading="lazy">
+                    <figcaption>
+                        Delicious Steamed Momo
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="images/curry.png"
+                         alt="Freshly prepared chicken curry"
+                         class="gallery-image"
+                         loading="lazy">
+                    <figcaption>
+                        Special Chicken Curry
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="images/chowmein.png"
+                         alt="Chicken chowmein with fresh vegetables"
+                         class="gallery-image"
+                         loading="lazy">
+                    <figcaption>
+                        Chicken Chowmein
+                    </figcaption>
+                </figure>
+<figure class="gallery-item">
+    <img src="images/dal-bhat.png"
+         alt="Traditional Nepali Dal Bhat"
+         class="gallery-image"
+         loading="lazy">
+    <figcaption>
+        Traditional Nepali Dal Bhat
+    </figcaption>
+</figure>
+<figure class="gallery-item">
+    <img src="images/selroti.png"
+         alt="Traditional Nepali Sel Roti"
+         class="gallery-image"
+         loading="lazy">
+    <figcaption>
+        Traditional Sel Roti
+    </figcaption>
+</figure>
+<figure class="gallery-item">
+    <img src="images/thukpa.png"
+         alt="Hot Nepali noodle soup"
+         class="gallery-image"
+         loading="lazy">
+    <figcaption>
+        Chicken Thukpa
+    </figcaption>
+</figure>
+<figure class="gallery-item">
+    <img src="images/samosa.png"
+         alt="Crispy golden vegetable samosas"
+         class="gallery-image"
+         loading="lazy">
+    <figcaption>
+        Crispy Samosa
+    </figcaption>
+</figure>
+            </div>
+        </section>
+        <!-- INTERACTIVE GALLERY PREVIEW -->
+<div id="gallery-modal"
+     class="gallery-modal"
+     role="dialog"
+     aria-modal="true"
+     aria-label="Gallery photo preview"
+     style="display: none;">
+    <div class="gallery-modal-box">
+        <button type="button"
+                id="close-gallery"
+                aria-label="Close image">
+            &times;
+        </button>
+        <img id="gallery-modal-image"
+             src=""
+             alt="">
+        <p id="gallery-modal-caption"></p>
+    </div>
+</div>
+    </main>
+    <footer>
+        <p>
+            &copy; 2026 The Crimson Table.
+            All Rights Reserved.
+        </p>
+    </footer>
+    <!-- jQuery Library -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- Interactive Gallery JavaScript -->
+<script src="gallery.js"></script>
+</body>
+</html>

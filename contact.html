@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Table | The Crimson Table</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <h2 class="logo">The Crimson Table</h2>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li>
+                <a href="contact.html" aria-current="page">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="contact-section">
+            <h1>Book a Table</h1>
+            <p class="contact-intro">
+                Reserve your table at The Crimson Table
+                and enjoy an unforgettable dining experience.
+            </p>
+            <div class="booking-container">
+           <h2>Make a Reservation</h2>
+            <p class="form-intro">
+                    Please fill in the details below. All fields marked * are required.
+            </p>
+<button type="button"
+        id="booking-info-btn"
+        aria-controls="booking-info"
+        aria-expanded="false">
+        Show Booking Information
+</button>
+<div id="booking-info" style="display: none;">
+    <h3>Booking Information</h3>
+    <p>
+        Welcome to The Crimson Table!. Please select your preferred date, time and number of guests.
+    </p>
+    <p>
+        This is a demonstration booking system created for a university project. No real restaurant reservation is made.
+    </p>
+</div>
+            <form id="booking-form">
+                    <div class="form-group">
+                    <label for="customer-name">Full Name*</label>
+                    <input
+                            type="text"
+                            id="customer-name"
+                            name="customerName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                    >        
+                    </div>
+                    <div class="form-group">
+                        <label for="customer-email">Email Address*</label>
+                        <input
+                            type="email"
+                            id="customer-email"
+                            name="customerEmail"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="customer-phone">Phone Number*</label>
+                        <input
+                            type="tel"
+                            id="customer-phone"
+                            name="customerPhone"
+                            placeholder="Enter your phone number"
+                            autocomplete="tel"
+                            minlength="7"
+                            maxlength="20"
+                            required
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="booking-date">booking Date*</label>
+                        <input
+                            type="date"
+                            id="booking-date"
+                            name="bookingDate"
+                            required
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="booking-time">Booking Time*</label>
+                        <select
+                            id="booking-time"
+                            name="bookingTime"
+                            required
+                        >
+                            <option value="">
+                            </option>
+                            <option value="12:00">12:00 PM</option>
+                            <option value="13:00">1:00 PM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="15:00">3:00 PM</option>
+                            <option value="17:00">5:00 PM</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="19:00">7:00 PM</option>
+                            <option value="20:00">8:00 PM</option>
+                            <option value="21:00">9:00 PM</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="number-guests">Number of Guests*</label>
+                        <select
+                            id="number-guests"
+                            name="numberGuests"
+                            required
+                        >
+                            <option value="">
+                            </option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5 People</option>
+                            <option value="6">6 People</option>
+                            <option value="7">7 People</option>
+                            <option value="8">8 People</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="special-requests">Special Requests (Optional)*</label>
+                        <textarea id="special-requests" name="specialRequests"rows="4" placeholder="Any special requests?"></textarea>
+                    </div>
+                    <button type="submit" class="booking-btn">
+                        Book Now
+                    </button>
+                    <p id="booking-message" role="status" aria-live="polite">
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!-- FOOTER SECTION -->
+    <footer>
+        <p>
+            &copy; 2026 The Crimson Table.
+            All Rights Reserved.
+        </p>
+    </footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
