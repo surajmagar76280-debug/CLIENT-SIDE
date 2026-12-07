@@ -69,8 +69,7 @@ An internet connection is required to load the jQuery library used for the inter
 
 ## 7. GitHub Repository
 The Crimson Table website uses Git for version control.
-GitHub Repository Link: To be added after publishing.
-Git was used to track changes and manage the development of the project.
+GitHub Repository Link: https://github.com/surajmagar76280-debug/CLIENT-SIDEGit was used to track changes and manage the development of the project.
 
 
 ## 8. Acknowledgements
