@@ -56,8 +56,8 @@ This website was developed as part of a group coursework project for the COM109 
 | Group Member | Contributions |
 | --- | --- |
 | Salina Thapa | [ Developed the six website pages using HTML and CSS, implemented JavaScript and jQuery Functionality, created and tested the booking form, designed responsive layout] |
-| [Suraj Magar] | [Evaluate the website's responsiveness across different screen sizes, test navigation and interactive features, and document any usability issues identified.] |
-| [Sanjil] | [Review website accessibility, test booking form validation, check content consistency and assist with final quality assurance and documentation.] |
+| Suraj Magar | [Evaluate the website's responsiveness across different screen sizes, test navigation and interactive features, and document any usability issues identified.] |
+| Sanjil | [Review website accessibility, test booking form validation, check content consistency and assist with final quality assurance and documentation.] |
 
 ## 6. How to Run the Website
 1. Download and extract the project ZIP file.
